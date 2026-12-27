@@ -36,5 +36,4 @@ Upheld Rate     = upheld complaints / total complaints
 - The data does not give the reason for each complaint
 - The forecast is a rough estimate based on seven years
 
-## 👤 Author
-**Your Name** · [LinkedIn](https://www.linkedin.com/)
+
